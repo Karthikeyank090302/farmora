@@ -1,0 +1,102 @@
+# ==============================
+#  General / System Files
+# ==============================
+*.log
+*.tmp
+*.swp
+*.class
+*.pyc
+.DS_Store
+Thumbs.db
+
+# ==============================
+#  IDE / Editor Files
+# ==============================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ==============================
+# Flutter / Dart
+# ==============================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+
+# ==============================
+#  Environment Variables
+# ==============================
+.env
+.env.*
+*.env
+
+# ==============================
+#  Android
+# ==============================
+android/.gradle/
+android/app/build/
+android/local.properties
+android/key.properties
+
+# ==============================
+#  iOS
+# ==============================
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/.last_build_id
+
+# ==============================
+# macOS
+# ==============================
+macos/Pods/
+macos/Flutter/ephemeral/
+
+# ==============================
+#  Windows
+# ==============================
+windows/flutter/ephemeral/
+
+# ==============================
+#  Linux
+# ==============================
+linux/flutter/ephemeral/
+
+# ==============================
+# Web
+# ==============================
+web/build/
+
+# ==============================
+# 🔧 Misc Flutter Generated
+# ==============================
+**/doc/api/
+app.*.symbols
+app.*.map.json
+
+# ==============================
+#  Firebase / Secrets (if used later)
+# ==============================
+google-services.json
+GoogleService-Info.plist
+
+# ==============================
+#  Lock Files (Optional)
+# ==============================
+# Uncomment if needed
+# pubspec.lock
+
+# ==============================
+#  Backup / Temp Files
+# ==============================
+*.bak
+*.old
+*.orig
